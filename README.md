@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="pages/static/FieldGlance.png" alt="Field Glance app icon">
+  <a href="https://field-glance.liam.earth">
+    <img src="pages/static/FieldGlance.png">
+  </a>
 </p>
 
 <h1 align="center">Field Glance</h1>
